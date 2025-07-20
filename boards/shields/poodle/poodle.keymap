@@ -81,7 +81,7 @@ ZMK_COMBO(ret,    &kp RET,         LM2 LM3,     BSE SYM, 30, 100)
 ZMK_COMBO(esc,    &kp ESC,         LM1 LM3,     BSE SYM, 50, 180)
 
 // SPECIAL
-ZMK_COMBO(gaming, &tog GME,        LT1 RT1,     GME BSE, 45, 350)
+ZMK_COMBO(gaming, &tog GME,        LT1 RT1,     GME BSE, 40,   0)
 ZMK_COMBO(caps_w, &caps_word,      LH0 LH1,         BSE, 38, 400)
 ZMK_COMBO(caps_b, &kp CAPS,        RH0 RH1,         BSE, 38, 350)
 
@@ -142,9 +142,9 @@ ZMK_LAYER(numbers,
 
 ZMK_LAYER(gaming, 
 				&kp FSLH		&kp UP			&kp DOT											&kp M			&kp G			&kp W
-&kp RCTRL		&kp LEFT		&kp DOWN		&kp RIGHT		&kp TAB			&kp BSPC		&kp H			&kp T			&kp N			&kp S
-&kp LSHFT		&kp Y			&kp O			&kp U			&kp ESC			&kp RET			&kp L			&kp D			&kp P			&kp F
-								&kp J			&kp SPACE 										&kp R			&kp Z
+&kp C			&kp LEFT		&kp DOWN		&kp RIGHT		&kp TAB			&kp BSPC		&kp H			&kp T			&kp N			&kp S
+&kp B			&kp Y			&kp O			&kp U			&kp ESC			&kp RET			&kp L			&kp D			&kp P			&kp F
+								&kp LALT		&kp SPACE 										&kp R			&kp RCTRL
 )
 
 ZMK_LAYER(sym,
