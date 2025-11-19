@@ -107,13 +107,6 @@ ZMK_COMBO(perce,  &kp PERCENT,     LB4 LB3,         BSE, 50,   0)
 ZMK_COMBO(quest,  &kp QMARK,       RM3 RT3,         BSE, 50,   0)
 ZMK_COMBO(excl,   &kp EXCL,        RM2 RT2,         BSE, 50,   0)
 
-// DIACRITS
-ZMK_COMBO(a_acc,  &kp RA(X),       LM1 LT1,         BSE, 45,   0)
-ZMK_COMBO(e_acc,  &kp RA(G),       LM2 LT2,         BSE, 45,   0)
-ZMK_COMBO(i_acc,  &kp RA(B),       LM3 LT3,         BSE, 45,   0)
-ZMK_COMBO(o_acc,  &kp RA(DOT),     LM2 LB2,         BSE, 45,   0)
-ZMK_COMBO(u_acc,  &kp RA(J),       LM1 LB1,         BSE, 45,   0)
-
 ZMK_COMBO(backt,  &kp GRAVE,       RM1 RT1,         BSE, 45,   0)
 // ZMK_COMBO(grave,  &kp RA(GRAVE),   RM1 RT1,         BSE, 45,   0)
 // ZMK_COMBO(circum, &kp RA(N6),      RM2 RT2,         BSE, 45,   0)
@@ -121,14 +114,14 @@ ZMK_COMBO(backt,  &kp GRAVE,       RM1 RT1,         BSE, 45,   0)
  
 ZMK_LAYER(alpha,
 				&kp FSLH		&kp SQT			&kp	DOT											&kp M			&kp G			&kp W
-&lm LCTRL C		&lm LALT I		&lm LSHFT E		&lt NAV A		&kp COMMA		&kp K			&lt NUM H		&rm RSHFT T		&rm LALT N		&rm RCTRL S
+&lm LCTRL C		&lm LALT I		&lt NAV E 		&lm LSHFT A		&kp COMMA		&kp K			&rm RSHFT H 	&lt NUM T		&rm LALT N		&rm RCTRL S
 &kp B			&kp Y			&kp O			&kp U			&kp MINUS		&kp X			&kp L			&kp D			&kp P			&kp F
-								&sk LSHFT		&mt LGUI SPACE									&lt SYM R		&sk RSHFT
+								&sk LSHFT		&mt LGUI SPACE									&lt SYM R		&sk RA(SQT)
 )
 
 ZMK_LAYER(navigation,
 				&none			&none			&none											&none			&none			&none
-&kp LCTRL		&kp LALT		&kp LSHFT		&none			&none			&kp LC(PLUS)	&kp LEFT		&kp DOWN		&kp UP			&kp RIGHT
+&kp LCTRL		&kp LALT		&none			&kp LSHFT		&none			&kp LC(PLUS)	&kp LEFT		&kp DOWN		&kp UP			&kp RIGHT
 &kp LC(C)		&kp LC(V)		&kp LC(X)		&none			&none			&kp LC(MINUS)	&kp HOME		&kp PG_DN		&kp PG_UP		&kp END
 								&none			&none											&none			&none
 )
