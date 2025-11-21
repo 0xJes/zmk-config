@@ -118,7 +118,7 @@ ZMK_LAYER(alpha,
 				&kp FSLH		&kp SQT			&kp	DOT											&kp M			&kp G			&kp W
 &lm LCTRL C		&lm LALT I		&lt NAV E 		&lm LSHFT A		&kp COMMA		&kp K			&rm RSHFT H 	&lt NUM T		&rm LALT N		&rm RCTRL S
 &kp B			&kp Y			&kp O			&kp U			&kp MINUS		&kp X			&kp L			&kp D			&kp P			&kp F
-								&sk LSHFT		&mt LGUI SPACE									&lt SYM R		&kp RA(SQT)
+								&sk LSHFT		&mt LGUI SPACE									&lt SYM R		&mt RA(GRAVE) RA(SQT)
 )
 
 ZMK_LAYER(navigation,
