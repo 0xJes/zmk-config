@@ -3,6 +3,6 @@ id: poodle
 name: Poodle
 type: shield
 url: https://github.com/0xJes/keyboards
-requires: [nice_nano_v2]
+requires: [promicro_nrf52840]
 features:
   - keys
