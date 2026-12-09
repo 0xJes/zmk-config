@@ -18,5 +18,5 @@
 #
 ---
 include:
-  - board: promicro_nrf52840//zmk
+  - board: nice_nano//zmk
     shield: poodle
