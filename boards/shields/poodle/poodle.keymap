@@ -10,8 +10,7 @@
 #define BSE 0
 #define NAV 1
 #define NUM 2
-#define GME 3
-#define SYM 4
+#define SYM 3
 
 // behavior configuration
 
@@ -80,7 +79,6 @@ ZMK_COMBO(ret,    &kp RET,         LM2 LM3,     BSE SYM, 30, 100)
 ZMK_COMBO(esc,    &kp ESC,         LM1 LM3,     BSE SYM, 50, 180)
 
 // SPECIAL
-ZMK_COMBO(gaming, &tog GME,        LT1 RT1,     GME BSE, 40,   0)
 ZMK_COMBO(caps_w, &caps_word,      LH0 LH1,         BSE, 38, 400)
 ZMK_COMBO(caps_b, &kp CAPS,        RH0 RH1,         BSE, 38, 350)
 
@@ -133,13 +131,6 @@ ZMK_LAYER(numbers,
 &kp N3			&kp N2			&kp N1			&kp N0			&trans		&none		&none		&rm LSHFT RA(SEMI)	&rm LALT RA(N2)		&rm RCTRL RA(N3)
 &kp N7			&kp N6			&kp N5			&kp N4			&trans		&none		&none		&kp LS(RA(N1))		&kp LS(RA(N2))		&kp LS(RA(N3))
 								&trans			&trans									&trans		&trans
-)
-
-ZMK_LAYER(gaming, 
-				&kp FSLH		&kp SQT			&kp DOT											&kp M			&kp G			&kp W
-&kp LCTRL		&kp I 			&kp E			&kp A			&kp TAB			&kp BSPC		&kp H			&kp T			&kp N			&kp S
-&kp LSHFT		&kp Y			&kp O			&kp U			&kp ESC			&kp RET			&kp L			&kp D			&kp P			&kp F
-								&kp X			&kp SPACE 										&kp R			&kp Z
 )
 
 ZMK_LAYER(sym,
