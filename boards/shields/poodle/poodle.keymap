@@ -127,8 +127,8 @@ ZMK_LAYER(navigation,
 )
 
 ZMK_LAYER(numbers,
-				&kp N9			&kp N8			&trans									&trans		&trans				&trans
-&kp N3			&kp N2			&kp N1			&kp N0			&trans		&trans 	&none		&rm LSHFT RA(SEMI)	&rm RA RA(N2)		&rm RCTRL RA(N3)
+				&kp N9			&kp N8			&trans									&trans		&trans		&trans
+&kp N3			&kp N2			&kp N1			&kp N0			&trans		&trans 		&none		&rm LSHFT RA(SEMI)	&rm RALT RA(N2)		&rm RCTRL RA(N3)
 &kp N7			&kp N6			&kp N5			&kp N4			&trans		&trans		&trans		&trans		&trans		&trans
 								&trans			&trans									&trans		&trans
 )
