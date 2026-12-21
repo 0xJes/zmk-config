@@ -72,15 +72,15 @@ ZMK_COMBO(enie,   &kp RA(N),       RT1 RM2,         BSE, 35,   0)
 
 // CONTROL CHARACTERS
 ZMK_COMBO(tab,    &kp TAB,         RM1 RM2,         BSE, 20, 180)
-ZMK_COMBO(bspc,   &kp BSPC,        RM2 RM3, BSE NAV SYM, 40,  70)
-ZMK_COMBO(del,    &kp DEL,         RM3 RM4, BSE NAV SYM, 60, 100)
-ZMK_COMBO(ret,    &kp RET,         LM2 LM3,     BSE SYM, 30, 100)
-ZMK_COMBO(esc,    &kp ESC,         LM1 LM3,     BSE SYM, 50, 180)
+ZMK_COMBO(bspc,   &kp BSPC,        RM2 RM3,     BSE NAV, 40,  70)
+ZMK_COMBO(del,    &kp DEL,         RM3 RM4,     BSE NAV, 60, 100)
+ZMK_COMBO(ret,    &kp RET,         LM2 LM3,         BSE, 30, 100)
+ZMK_COMBO(esc,    &kp ESC,         LM1 LM3,         BSE, 50, 180)
 
 // SPECIAL
 ZMK_COMBO(caps_w, &caps_word,      LH0 LH1,         BSE, 38, 400)
 ZMK_COMBO(caps_b, &kp CAPS,        RH0 RH1,         BSE, 38, 350)
-
+  
 // SYMBOLS: HOME CLUSTER
 ZMK_COMBO(colon,  &kp COLON,       LM1 LM4,     BSE NUM, 40, 100)
 ZMK_COMBO(semi,   &kp SEMI,        RM1 RM4,         BSE, 40, 100)
