@@ -10,6 +10,7 @@
 #define BSE 0
 #define NAV 1
 #define NUM 2
+#define SPC 3
 
 // behavior configuration
 
@@ -142,4 +143,11 @@ ZMK_LAYER(numbers,
 &kp N3			&kp N2			&kp N1			&kp N0			&trans		&trans 		&rm LSHFT RA(SEMI)		&none		&rm RALT RA(N2)		&rm RCTRL RA(N3)
 &kp N7			&kp N6			&kp N5			&kp N4			&trans		&trans		&trans		&trans		&trans		&trans
 								&trans			&trans									&trans		&trans
+)
+
+ZMK_LAYER(special,
+				&kp N9			&kp N8			&LC(C)									&trans		&trans		&trans
+&kp N3			&kp N2			&kp N1			&LC(V)			&trans		&trans 		&rm LSHFT RA(SEMI)		&none		&rm RALT RA(N2)		&rm RCTRL RA(N3)
+&kp N7			&kp N6			&none			&LC(X)			&trans		&trans		&trans		&trans		&trans		&trans
+								&none			&none									&trans		&trans
 )
