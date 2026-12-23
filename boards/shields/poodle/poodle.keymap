@@ -146,8 +146,8 @@ ZMK_LAYER(numbers,
 )
 
 ZMK_LAYER(special,
-				&kp N9			&kp N8			&LC(C)									&trans		&trans		&trans
-&kp N3			&kp N2			&kp N1			&LC(V)			&trans		&trans 		&rm LSHFT RA(SEMI)		&none		&rm RALT RA(N2)		&rm RCTRL RA(N3)
-&kp N7			&kp N6			&none			&LC(X)			&trans		&trans		&trans		&trans		&trans		&trans
+				&none			&none			&kp LC(C)									&trans		&trans		&trans
+&kp N3			&none			&none			&kp LC(V)			&trans		&trans 		&rm LSHFT RA(SEMI)		&none		&rm RALT RA(N2)		&rm RCTRL RA(N3)
+&kp N7			&none			&none			&kp LC(X)			&trans		   &trans		&trans		&trans		&trans		&trans
 								&none			&none									&trans		&trans
 )
