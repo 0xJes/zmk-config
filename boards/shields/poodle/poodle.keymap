@@ -61,7 +61,7 @@ ZMK_BEHAVIOR(qu, macro,
     bindings = <&kp Q &kp U>;
 )
 
-//        NAME    OUTPUT           COMBOS        LAYERS TIME IDLE
+// NAME           OUTPUT           COMBOS        LAYERS TIME IDLE
 // ALPHA
 ZMK_COMBO(z,      &kp Z,           RT1 RT3,         BSE, 30,   0) // inc
 ZMK_COMBO(v,      &kp V,           RB2 RB3,         BSE, 35,   0) // inc
@@ -99,7 +99,7 @@ ZMK_COMBO(tilde,  &kp TILDE,       RM0 RB0,         BSE, 50,   0)
 ZMK_COMBO(apms,   &kp AMPS,        RB1 RB4,         BSE, 50,   0)
 ZMK_COMBO(pipe,   &kp PIPE,        LB1 LB4,         BSE, 50,   0)
 ZMK_COMBO(caret,  &kp CARET,       RB4 RB3,         BSE, 50,   0)
-ZMK_COMBO(perce,  &kp PERCENT,     LB4 LB3,         BSE, 50,   0)
+ZMK_COMBO(perce,  &kp PERCENT,     LB4 LB3,         BSE, 40,   0) // %
 
 // SYMBOLS: PAIRS
 ZMK_COMBO(oquest, &kp RA(QMARK),   LM3 LT3,         BSE, 50,   0)
