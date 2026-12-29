@@ -86,7 +86,7 @@ ZMK_COMBO(colon,  &kp COLON,       LM1 LM4,     BSE NUM, 40, 100)
 ZMK_COMBO(semi,   &kp SEMI,        RM1 RM4,         BSE, 40, 100)
 ZMK_COMBO(under,  &kp UNDER,       RM1 RM3,         BSE, 45, 100)
 
-// SYMBOLS: LEFT UPPER CLUSTER
+// SYMBOLS
 ZMK_COMBO(equal,  &kp EQUAL,       LT3 LT1,         BSE, 35,   0)
 ZMK_COMBO(dqt,    &kp DQT,         LT2 LT1,         BSE, 35,   0)
 ZMK_COMBO(star,   &kp STAR,        LT2 LT3,     NUM BSE, 30,   0)
@@ -98,7 +98,7 @@ ZMK_COMBO(hash,   &kp HASH,        LB3 LB1,         BSE, 50,   0)
 ZMK_COMBO(tilde,  &kp TILDE,       RM0 RB0,         BSE, 50,   0)
 ZMK_COMBO(apms,   &kp AMPS,        RB1 RB4,         BSE, 50,   0)
 ZMK_COMBO(pipe,   &kp PIPE,        LB1 LB4,         BSE, 50,   0)
-ZMK_COMBO(caret,  &kp CARET,       RB4 RB3,         BSE, 50,   0)
+ZMK_COMBO(caret,  &kp CARET,       RB4 RB3,         BSE, 40,   0) // ^
 ZMK_COMBO(perce,  &kp PERCENT,     LB4 LB3,         BSE, 40,   0) // %
 
 // SYMBOLS: PAIRS
